@@ -26,6 +26,7 @@
 * Код **200** - Успешное создание платежа
 ***
 ```json
+{
   "bonus_income": "50.000",
   "bonus_spent": "0",
   "business_id": "331deceb-4eff-4e8d-82f3-67fbc4bdb359",
