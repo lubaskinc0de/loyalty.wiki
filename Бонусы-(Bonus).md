@@ -20,7 +20,7 @@
 * Код **404** - Участие с переданным ID не найдено
 
 ## Рассчитать новую сумму покупки с учетом скидки
-* URL: */bonus/discount/?membership_id={}&purchase_amount={}**
+* URL: **/bonus/discount/?membership_id={}&purchase_amount={}**
 * Метод: **GET**
 * Требуемая роль: Business
 * Авторизация: требуется
