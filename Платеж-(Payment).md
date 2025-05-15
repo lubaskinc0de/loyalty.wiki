@@ -28,15 +28,7 @@
 ***
 ```json
 {
-  "bonus_income": "50.000",
-  "bonus_spent": "0",
-  "business_id": "331deceb-4eff-4e8d-82f3-67fbc4bdb359",
-  "client_id": "afd5bda7-70ae-40aa-9246-c9a8acad3a72",
-  "created_at": "2025-05-15T18:33:50.193611+00:00",
-  "discount_sum": "0",
-  "payment_id": "c3af002d-f86d-40b5-8edd-9a53ee3bfaf2",
-  "payment_sum": "50.05",
-  "service_income": "2.5025"
+  "payment_id": "67c63a28-7e2c-4470-aadf-5da2a5533dea"
 }
 ```
 Где:
