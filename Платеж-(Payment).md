@@ -77,7 +77,7 @@
 ### Применение скидки
 Если в теле запроса в поле apply_discount установлено ``true``, то во время платежа применяется скидка, и списываются бонусы клиента.
 Новая сумма платежа с учетом скидки рассчитывается по формуле:
-```
+```py
 max_discount = purchase_amount * MAX_DISCOUNT
 potential_discount = bonus_balance * money_for_bonus
 
