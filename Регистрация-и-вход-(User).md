@@ -122,7 +122,7 @@
 ### Авторизация через swagger:
 Нажмите на кнопку (см. скриншот ниже) и введите туда Bearer-токен
 ![image](https://github.com/user-attachments/assets/3494f94d-d808-4d4b-bc12-df874b870aeb)
-### Авторизация через API запрос:
+### Авторизация через Header запроса:
 В качестве одного из заголовков (header'ов) отправьте
 ```
 Authorization: Bearer {token}
